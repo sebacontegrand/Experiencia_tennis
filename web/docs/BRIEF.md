@@ -151,7 +151,7 @@ La marca es la de **Gabriela Bruno**: monograma "GB" dorado sobre azul marino, c
 ## 8. Decisiones ya tomadas
 
 - **Alcance:** el sitio es solo de Experiencia Tenis. No incluye Gabriela Bruno Consulting.
-- **Contacto público:** WhatsApp +54 9 11 2390 2736, email gabrielabrunotenis@gmail.com, e Instagram (usuario pendiente: `TODO(negocio)`). Cargalos en un único archivo de configuración.
+- **Contacto público:** WhatsApp +54 9 11 2390 2736, email experienciatenisgb@gmail.com, e Instagram @Experiencia_tenis (actualizado 26/11). Cargalos en un único archivo de configuración.
 - **Cobro:** transferencia y Mercado Pago, los dos. Transferencia desde la fase 2 (alias/CBU pendiente: `TODO(negocio)`), Mercado Pago en la fase 5.
 - **Dominio:** a definir. Arrancamos con la URL de Vercel; la URL base del sitio sale de una variable de entorno.
 

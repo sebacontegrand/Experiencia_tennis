@@ -33,8 +33,8 @@ export const siteConfig = {
     whatsappNumber: "5491157364407", // formato wa.me: sin +, sin espacios
     whatsappDisplay: "+54 9 11 5736 4407",
     whatsappDefaultMessage: "¡Hola! Quiero saber más sobre Experiencia Tenis.",
-    email: "gabrielabrunotenis@gmail.com",
-    instagramUser: "gabibruno_todotenis" as string | null,
+    email: "experienciatenisgb@gmail.com",
+    instagramUser: "Experiencia_tenis" as string | null,
   },
 
   payments: {

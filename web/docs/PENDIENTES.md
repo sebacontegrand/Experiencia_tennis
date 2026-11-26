@@ -7,10 +7,10 @@ No se inventan: hasta que lleguen, el sitio muestra un marcador neutro o "Consul
 |---|---|---|---|
 | 1 | Precio al público de Villa Gesell por tipo de habitación y base | Se carga desde el panel: `/admin/experiencias` → Opciones y precios. Vacío = «Consultar». Costos del presupuesto del 12/11 listos para cargar en Costos y ganancia (20 %, precio sugerido) | Pendiente (lo carga Sebastián/Gabriela en el panel) |
 | 2 | ¿Villa Gesell es solo para mujeres o mixta? | Se elige en el panel (Datos → Para quién es). «Solo mujeres» oculta la pregunta de género | Pendiente (lo define Gabriela) |
-| 3 | Usuario de Instagram | `src/config/site.ts` | ✅ `gabibruno_todotenis` (11/11) |
+| 3 | Usuario de Instagram | `src/config/site.ts` | ✅ `Experiencia_tenis` (26/11; antes `gabibruno_todotenis`) |
 | 4 | Alias o CBU para transferencias (y titular) | `src/config/site.ts`, email de inscripción, pantalla de confirmación | Pendiente |
 | 5 | Logo vectorial (SVG) o PNG de alta resolución | `public/brand/`, componente `<Logo />`. Desde el 17/11 se usan los logos extraídos en alta del manual (TENIS.pdf); faltan los SVG originales del diseño | Parcial |
-| 6 | Confirmar que el email (gabrielabrunotenis@gmail.com) es el de esta web. WhatsApp: +54 9 11 5736 4407 (de Gabriela, confirmado 12/11) | `src/config/site.ts` | Email pendiente |
+| 6 | Email de la web: experienciatenisgb@gmail.com (26/11). WhatsApp: +54 9 11 5736 4407 (de Gabriela, confirmado 12/11) | `src/config/site.ts` | ✅ |
 | 7 | Texto más personal de "Quiénes somos" y foto de Gabriela | `/nosotros` (hoy usa la bio del dossier de hoteles) · `src/content/b2b.ts` | Pendiente |
 | 8 | Condiciones de inscripción, seña y cancelación | Detalle de experiencia, inscripción, emails | Pendiente |
 | 9 | Responsable de la base de datos para la política de privacidad (nombre/razón social, CUIT, domicilio) e inscripción ante la AAIP | `/privacidad` | Pendiente |
